@@ -1,20 +1,40 @@
 # Trending, Tested
 
-Companion repo for the YouTube channel [@TrendingTested](https://www.youtube.com/@TrendingTested).
+Companion repo for the YouTube channel [@TrendingTested](https://www.youtube.com/@TrendingTested): new GitHub repos and coding-agent tips, tested, with the results written down.
 
-Every week the show picks the newest GitHub repos gaining stars fastest, sets them up with a coding agent (Claude Code, Codex and others) and gives each one a verdict: **use now**, **watch** or **skip**.
+## Tests you can repeat
 
-This repo holds what you need to repeat it yourself:
+| Test | Result | Video |
+|---|---|---|
+| [Does a "verify" skill help Claude Code?](tests/verify-skill/) | 48 runs. All 48 worked, with and without the skill. With Opus 5.6 the skill added time and cost. | Coming soon |
+| [One prompt, four Claude models](tests/clock-four-models/) | 12 runs of the same 3D watch film. Middle results: from 4:23 and $0.59 (Sonnet 5.6) to 17:45 and $3.22 (Opus 5.5). | [Watch](https://www.youtube.com/watch?v=3DcP1CdwwQ0) |
 
-- `weeks/YYYY-Www/`: the week's picks, verdicts and star-health notes
-- `setups/<repo>/`: ready setup files per pick (Claude Code skill or plugin folder, `AGENTS.md` snippet for Codex, MCP config)
+Each folder has the prompt or skill, the results of every run, and what the test does not prove.
 
-First episode: Tuesday 5 January 2027.
+## More videos
+
+- [Is software now faster to build than to plan? I checked the sources](https://www.youtube.com/watch?v=FW2GiqFd2ug)
+- [Who can write software? 1,200, then 47 million, then everyone](https://www.youtube.com/watch?v=B0w83GT0bWQ) (Short)
+- [1 prompt, 4 Claude models. Which watch wins?](https://www.youtube.com/watch?v=E9gf3hXyeoI) (Short)
+
+## Coming on 5 January 2027
+
+The first episode: five GitHub repos that climbed fast in December, each with a verdict (**use now**, **watch** or **skip**), a star-health check and the setup files. They will be added here with the video.
+
+## Free lab
+
+Step-by-step lessons, practice projects and a place to post your own results: [Trending, Tested on Skool](https://www.skool.com/trending-tested-lab-3764).
 
 ## Before you run anything
 
-Test new repos in a throwaway container or VM first. Star counts can be bought, and some fast-rising repos are malware bait. The star-health notes say what was checked, but check a repo yourself before you run it on anything that matters.
+Test new repos in a throwaway container or VM first. Star counts can be bought, and some fast-rising repos are malware bait. Check a repo yourself before you run it on anything that matters.
 
-Independent project, not affiliated with GitHub. Not financial, legal or security advice.
+## About
 
-The presenter in the videos is an AI avatar of the channel's creator, made from his own footage and voice, with his consent.
+Made by Dimitar at [Heaven Interactive](https://heaveninteractive.net), a studio in Bulgaria that builds websites, apps and AI agents.
+
+The first videos, and some parts of later ones, use a digital twin of Dimitar or an AI copy of his voice, made with his consent.
+
+Independent project, not affiliated with GitHub or Anthropic. Not financial, legal or security advice.
+
+The files in this repo are under the [MIT licence](LICENSE).

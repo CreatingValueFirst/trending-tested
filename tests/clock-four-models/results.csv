@@ -1,0 +1,13 @@
+model,run,seconds,turns,cost_usd
+claude-opus-5-6,1,542,8,1.83
+claude-opus-5-6,2,656,12,2.17
+claude-opus-5-6,3,593,16,2.04
+claude-opus-5-5,1,1073,5,3.28
+claude-opus-5-5,2,1009,5,3.10
+claude-opus-5-5,3,1065,5,3.22
+claude-sonnet-5-6,1,266,12,0.61
+claude-sonnet-5-6,2,263,11,0.59
+claude-sonnet-5-6,3,255,5,0.57
+claude-sonnet-5-5,1,510,4,0.94
+claude-sonnet-5-5,2,325,3,0.57
+claude-sonnet-5-5,3,657,3,1.19
