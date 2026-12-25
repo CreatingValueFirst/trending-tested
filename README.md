@@ -6,7 +6,7 @@ Companion repo for the YouTube channel [@TrendingTested](https://www.youtube.com
 
 | Test | Result | Video |
 |---|---|---|
-| [Does a "verify" skill help Claude Code?](tests/verify-skill/) | 48 runs. All 48 worked, with and without the skill. With Opus 5.6 the skill added time and cost. | Coming soon |
+| [Does a "verify" skill help Claude Code?](tests/verify-skill/) | 48 runs. All 48 worked, with and without the skill. With Opus 5.6 the skill added time and cost. | [Watch](https://www.youtube.com/watch?v=D8lGFd_yRBk) |
 | [One prompt, four Claude models](tests/clock-four-models/) | 12 runs of the same 3D watch film. Middle results: from 4:23 and $0.59 (Sonnet 5.6) to 17:45 and $3.22 (Opus 5.5). | [Watch](https://www.youtube.com/watch?v=3DcP1CdwwQ0) |
 
 Each folder has the prompt or skill, the results of every run, and what the test does not prove.
