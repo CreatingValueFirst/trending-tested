@@ -1,0 +1,7 @@
+model,run,checks_passed,checks,seconds,cost_usd
+claude-opus-5-6,1,12,12,1298,2.93
+claude-opus-5-6,2,12,12,851,2.79
+claude-opus-5-6,3,12,12,1090,2.57
+gpt-6.3-astra,1,12,12,212,0.33
+gpt-6.3-astra,2,12,12,333,0.31
+gpt-6.3-astra,3,12,12,464,0.37
